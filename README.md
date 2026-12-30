@@ -41,7 +41,7 @@
 
 ## Как это сделано: человек + ИИ
 
-Перевод выполнен в связке **человек + ИИ-ассистент Qwen (Alibaba)**:
+Перевод выполнен в связке **человек + ИИ-ассистент Qwen4-Max (Alibaba) **:
 
 - **Человек** играет и тестирует: смотрит, как строки живут в реальном UI, ловит обрезания, переносы, контекстные ошибки.
 - **ИИ** переводит и пишет скрипты: валидация словаря, слияние патчей, установщик, упаковка.
@@ -71,7 +71,7 @@ powershell -ExecutionPolicy Bypass -File tools\merge-patch.ps1 -Dir "<игра>\
 
 - **Плагин LocalizationPatch v4.1.0** — [9138noms](https://github.com/9138noms/NuclearOption-LocalizationPatch). Переиспользование разрешено автором с указанием авторства.
 - **База словаря** — Shumatsu [UMA], Jonyx2, хомяк ([NuclearOption-RussianPatch](https://github.com/9138noms/NuclearOption-RussianPatch)).
-- **Переработка и расширение перевода** — miks1109 + Qwen (ИИ, Alibaba).
+- **Переработка и расширение перевода** — miks1109 + Qwen (ИИ, Alibaba, Qwen4-Max).
 - Строки игры © **Shockfront Studios**.
 - Перевод распространяется под лицензией **CC BY 4.0**.
 - Шрифт **Tektur** — SIL Open Font License 1.1 (текст лицензии: `files/OFL.txt`).
